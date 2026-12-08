@@ -1,0 +1,47 @@
+timestamp 1796689361
+version 7.5
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use sff_redesigned_v2 u_max_ff7 1 0 0 0 1 1800
+use core_max_next8 u_max_next 1 0 552 0 1 1794
+use clkdrv_core u_clkdrv 1 0 1736 0 1 1794
+use sff_redesigned_v2 u_max_ff2 1 0 0 0 1 1530
+use sff_redesigned_v2 u_max_ff3 1 0 540 0 1 1530
+use sff_redesigned_v2 u_max_ff4 1 0 1080 0 1 1530
+use sff_redesigned_v2 u_max_ff5 1 0 1620 0 1 1530
+use sff_redesigned_v2 u_max_ff6 1 0 2160 0 1 1530
+use subtract9_area_reduced u_sub 1 0 12 0 1 1300
+use core_zero8 u_zero 1 0 2296 0 1 1300
+use sff_redesigned_v2 u_reg_in5 1 0 0 0 1 1036
+use sff_redesigned_v2 u_reg_in6 1 0 540 0 1 1036
+use sff_redesigned_v2 u_reg_in7 1 0 1080 0 1 1036
+use sff_redesigned_v2 u_max_ff0 1 0 1620 0 1 1036
+use sff_redesigned_v2 u_max_ff1 1 0 2160 0 1 1036
+use sff_redesigned_v2 u_reg_in0 1 0 0 0 1 766
+use sff_redesigned_v2 u_reg_in1 1 0 540 0 1 766
+use sff_redesigned_v2 u_reg_in2 1 0 1080 0 1 766
+use sff_redesigned_v2 u_reg_in3 1 0 1620 0 1 766
+use sff_redesigned_v2 u_reg_in4 1 0 2160 0 1 766
+use add8_area_reduced u_add 1 0 12 0 1 540
+use core_acc_clear8 u_acc_clear 1 0 2146 0 1 540
+use sff_redesigned_v2 u_acc_ff5 1 0 0 0 1 276
+use sff_redesigned_v2 u_acc_ff6 1 0 540 0 1 276
+use sff_redesigned_v2 u_acc_ff7 1 0 1080 0 1 276
+use sff_redesigned_v2 u_reg_clear 1 0 1620 0 1 276
+use sff_redesigned_v2 u_reg_zero 1 0 2160 0 1 276
+use sff_redesigned_v2 u_acc_ff0 1 0 0 0 1 6
+use sff_redesigned_v2 u_acc_ff1 1 0 540 0 1 6
+use sff_redesigned_v2 u_acc_ff2 1 0 1080 0 1 6
+use sff_redesigned_v2 u_acc_ff3 1 0 1620 0 1 6
+use sff_redesigned_v2 u_acc_ff4 1 0 2160 0 1 6
+node "m2_34_669#" 8 871.618 34 669 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 316 170 320 112 5320 1346 0 0 0 0
+cap "u_reg_in0/Gnd" "m2_34_669#" 16.768
+cap "u_reg_in0/a_21_20#" "m2_34_669#" 0.356
+cap "u_add/Vdd" "m2_34_669#" 4.672
+cap "u_reg_in0/a_21_20#" "m2_34_669#" 18.438
+cap "m2_34_669#" "u_reg_in0/Vdd" 23.968
+cap "m2_34_669#" "u_reg_in0/Gnd" 7.296
+merge "u_reg_in0/Q" "u_add/A0" -465.461 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -84 -116 0 -16 -2964 -741 0 0 0 0
+merge "u_add/A0" "m2_34_669#"

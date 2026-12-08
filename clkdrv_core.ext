@@ -1,0 +1,232 @@
+timestamp 1796505231
+version 7.5
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+node "a_809_11#" 285 438.26 809 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_799_11#" 285 1.42109e-14 799 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_779_11#" 285 -5.32907e-15 779 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_759_11#" 285 -5.32907e-15 759 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_739_11#" 285 -5.32907e-15 739 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_719_11#" 285 -5.32907e-15 719 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_699_11#" 285 -5.32907e-15 699 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_679_11#" 285 -5.32907e-15 679 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_659_11#" 285 -5.32907e-15 659 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_639_11#" 285 -5.32907e-15 639 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_619_11#" 285 -5.32907e-15 619 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_599_11#" 285 -5.32907e-15 599 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_579_11#" 285 -5.32907e-15 579 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_559_11#" 285 -5.32907e-15 559 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_539_11#" 285 -5.32907e-15 539 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_519_11#" 285 -5.32907e-15 519 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_499_11#" 285 -5.32907e-15 499 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_479_11#" 285 -5.32907e-15 479 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_459_11#" 285 -5.32907e-15 459 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_439_11#" 285 -5.32907e-15 439 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_419_11#" 285 -5.32907e-15 419 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_399_11#" 285 -5.32907e-15 399 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_379_11#" 285 -5.32907e-15 379 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_359_11#" 285 -5.32907e-15 359 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_339_11#" 285 -5.32907e-15 339 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_319_11#" 285 -5.32907e-15 319 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_299_11#" 285 -5.32907e-15 299 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_279_11#" 285 -5.32907e-15 279 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "clk_out" 1674 3142.85 271 12 ndif 1134 702 2268 1026 0 0 0 0 0 0 0 0 0 0 11060 4956 6738 4510 0 0 0 0 0 0 0 0
+node "a_259_11#" 285 -5.32907e-15 259 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_239_11#" 285 -5.32907e-15 239 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_219_11#" 285 -5.32907e-15 219 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_199_11#" 285 -5.32907e-15 199 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_179_11#" 285 -5.32907e-15 179 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_159_11#" 285 -5.32907e-15 159 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_139_11#" 285 -5.32907e-15 139 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_119_11#" 285 -5.32907e-15 119 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_99_11#" 285 -5.32907e-15 99 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_79_11#" 285 -5.32907e-15 79 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_59_11#" 285 -5.32907e-15 59 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_39_11#" 285 -5.32907e-15 39 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_19_11#" 285 -5.32907e-15 19 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_n1_11#" 285 -5.32907e-15 -1 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_n11_11#" 285 438.26 -11 11 p 0 0 0 0 0 0 0 0 0 0 148 152 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "clk_in" 363 155.78 8 99 pc 0 0 0 0 0 0 0 0 0 0 196 196 0 0 50 30 163 112 0 0 0 0 0 0 0 0
+node "clk_stage_3" 11226 7082.39 91 12 ndif 378 234 756 342 0 0 0 0 0 0 5544 5544 0 0 8679 3512 4095 2754 0 0 0 0 0 0 0 0
+node "clk_stage_2" 3692 2353.96 31 12 ndif 126 78 252 114 0 0 0 0 0 0 1836 1836 0 0 2781 1148 1815 1218 0 0 0 0 0 0 0 0
+node "clk_stage_1" 1213 725.14 11 12 ndif 42 26 84 38 0 0 0 0 0 0 624 624 0 0 815 360 443 298 0 0 0 0 0 0 0 0
+node "Gnd" 2264 801.6 -6 0 pw 1680 1040 640 640 0 0 0 0 38164 1718 0 0 0 0 8000 2416 0 0 0 0 0 0 0 0 0 0
+node "Vdd" 17852 30527.8 -6 47 nw 640 640 3360 1520 39788 1722 0 0 0 0 0 0 0 0 9792 3424 6000 3200 18800 7920 0 0 0 0 0 0
+cap "clk_stage_3" "clk_out" 11432.4
+cap "Gnd" "clk_out" 4823.98
+cap "Gnd" "a_419_11#" 213.32
+cap "Vdd" "a_239_11#" 224.94
+cap "Vdd" "a_659_11#" 224.94
+cap "Vdd" "a_519_11#" 224.94
+cap "Vdd" "a_779_11#" 224.94
+cap "Gnd" "a_119_11#" 213.32
+cap "Gnd" "a_19_11#" 213.32
+cap "Gnd" "a_539_11#" 213.32
+cap "Gnd" "a_299_11#" 213.32
+cap "Gnd" "a_199_11#" 213.32
+cap "Vdd" "a_279_11#" 224.94
+cap "Vdd" "a_699_11#" 224.94
+cap "Vdd" "a_459_11#" 224.94
+cap "Gnd" "a_719_11#" 213.32
+cap "Gnd" "a_39_11#" 213.32
+cap "Vdd" "clk_stage_1" 1327.41
+cap "Gnd" "a_79_11#" 213.32
+cap "Vdd" "a_759_11#" 224.94
+cap "Vdd" "a_359_11#" 224.94
+cap "Gnd" "a_619_11#" 213.32
+cap "Vdd" "clk_stage_3" 12282.8
+cap "Vdd" "a_379_11#" 224.94
+cap "Gnd" "a_799_11#" 213.32
+cap "Vdd" "a_n1_11#" 224.94
+cap "clk_stage_1" "clk_stage_2" 911.022
+cap "Gnd" "a_399_11#" 213.32
+cap "Gnd" "a_179_11#" 213.32
+cap "Vdd" "a_259_11#" 224.94
+cap "Vdd" "a_499_11#" 224.94
+cap "clk_stage_2" "clk_stage_3" 3871.26
+cap "Vdd" "a_559_11#" 224.94
+cap "Gnd" "a_159_11#" 213.32
+cap "clk_stage_1" "clk_in" 67.2343
+cap "Gnd" "a_739_11#" 213.32
+cap "Gnd" "clk_stage_2" 2324.65
+cap "Vdd" "a_579_11#" 224.94
+cap "Vdd" "a_639_11#" 224.94
+cap "Gnd" "a_219_11#" 213.32
+cap "Vdd" "a_439_11#" 224.94
+cap "Vdd" "a_319_11#" 224.94
+cap "Gnd" "clk_in" 198.4
+cap "Gnd" "a_599_11#" 213.32
+cap "Vdd" "a_419_11#" 224.94
+cap "Vdd" "clk_out" 10402.9
+cap "Gnd" "a_139_11#" 213.32
+cap "Gnd" "a_59_11#" 213.32
+cap "Vdd" "a_119_11#" 224.94
+cap "Gnd" "a_479_11#" 213.32
+cap "Vdd" "a_19_11#" 224.94
+cap "Vdd" "a_539_11#" 224.94
+cap "a_339_11#" "Gnd" 213.32
+cap "Vdd" "a_299_11#" 224.94
+cap "Vdd" "a_199_11#" 224.94
+cap "Gnd" "a_99_11#" 213.32
+cap "Vdd" "a_719_11#" 224.94
+cap "Vdd" "a_39_11#" 224.94
+cap "Gnd" "a_679_11#" 213.32
+cap "Vdd" "a_79_11#" 224.94
+cap "Gnd" "a_239_11#" 213.32
+cap "Gnd" "a_659_11#" 213.32
+cap "Vdd" "a_619_11#" 224.94
+cap "Vdd" "a_799_11#" 224.94
+cap "Gnd" "a_519_11#" 213.32
+cap "Gnd" "a_779_11#" 213.32
+cap "Vdd" "a_399_11#" 224.94
+cap "Vdd" "a_179_11#" 224.94
+cap "a_279_11#" "Gnd" 213.32
+cap "Gnd" "a_699_11#" 213.32
+cap "Gnd" "a_459_11#" 213.32
+cap "Vdd" "a_159_11#" 224.94
+cap "Vdd" "a_739_11#" 224.94
+cap "Vdd" "clk_stage_2" 4376.09
+cap "Gnd" "clk_stage_1" 774.884
+cap "Vdd" "a_219_11#" 224.94
+cap "Gnd" "a_759_11#" 213.32
+cap "Gnd" "a_359_11#" 213.32
+cap "Gnd" "clk_stage_3" 6973.96
+cap "Vdd" "clk_in" 398.692
+cap "Vdd" "a_599_11#" 224.94
+cap "Gnd" "a_379_11#" 213.32
+cap "Gnd" "a_n1_11#" 213.32
+cap "Vdd" "a_139_11#" 224.94
+cap "Gnd" "a_259_11#" 213.32
+cap "Vdd" "a_59_11#" 224.94
+cap "Gnd" "a_499_11#" 213.32
+cap "Gnd" "a_559_11#" 213.32
+cap "Vdd" "a_479_11#" 224.94
+cap "Vdd" "a_339_11#" 224.94
+cap "Gnd" "a_579_11#" 213.32
+cap "Gnd" "a_639_11#" 213.32
+cap "Gnd" "a_439_11#" 213.32
+cap "Vdd" "a_99_11#" 224.94
+cap "Vdd" "a_679_11#" 224.94
+cap "Gnd" "a_319_11#" 213.32
+fet nfet 789 12 790 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 789 70 790 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 769 12 770 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 769 70 770 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 749 12 750 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 749 70 750 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 729 12 730 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 729 70 730 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 709 12 710 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 709 70 710 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 689 12 690 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 689 70 690 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 669 12 670 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 669 70 670 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 649 12 650 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 649 70 650 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 629 12 630 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 629 70 630 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 609 12 610 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 609 70 610 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 589 12 590 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 589 70 590 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 569 12 570 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 569 70 570 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 549 12 550 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 549 70 550 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 529 12 530 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 529 70 530 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 509 12 510 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 509 70 510 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 489 12 490 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 489 70 490 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 469 12 470 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 469 70 470 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 449 12 450 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 449 70 450 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 429 12 430 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 429 70 430 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 409 12 410 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 409 70 410 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 389 12 390 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 389 70 390 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 369 12 370 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 369 70 370 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 349 12 350 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 349 70 350 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 329 12 330 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 329 70 330 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 309 12 310 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 309 70 310 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 289 12 290 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 289 70 290 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 269 12 270 13 12 16 "Gnd" "clk_stage_3" 4 0 "Gnd" 6 0 "clk_out" 6 0
+fet pfet 269 70 270 71 24 28 "Vdd" "clk_stage_3" 4 0 "Vdd" 12 0 "clk_out" 12 0
+fet nfet 249 12 250 13 12 16 "Gnd" "clk_stage_2" 4 0 "Gnd" 6 0 "clk_stage_3" 6 0
+fet pfet 249 70 250 71 24 28 "Vdd" "clk_stage_2" 4 0 "Vdd" 12 0 "clk_stage_3" 12 0
+fet nfet 229 12 230 13 12 16 "Gnd" "clk_stage_2" 4 0 "Gnd" 6 0 "clk_stage_3" 6 0
+fet pfet 229 70 230 71 24 28 "Vdd" "clk_stage_2" 4 0 "Vdd" 12 0 "clk_stage_3" 12 0
+fet nfet 209 12 210 13 12 16 "Gnd" "clk_stage_2" 4 0 "Gnd" 6 0 "clk_stage_3" 6 0
+fet pfet 209 70 210 71 24 28 "Vdd" "clk_stage_2" 4 0 "Vdd" 12 0 "clk_stage_3" 12 0
+fet nfet 189 12 190 13 12 16 "Gnd" "clk_stage_2" 4 0 "Gnd" 6 0 "clk_stage_3" 6 0
+fet pfet 189 70 190 71 24 28 "Vdd" "clk_stage_2" 4 0 "Vdd" 12 0 "clk_stage_3" 12 0
+fet nfet 169 12 170 13 12 16 "Gnd" "clk_stage_2" 4 0 "Gnd" 6 0 "clk_stage_3" 6 0
+fet pfet 169 70 170 71 24 28 "Vdd" "clk_stage_2" 4 0 "Vdd" 12 0 "clk_stage_3" 12 0
+fet nfet 149 12 150 13 12 16 "Gnd" "clk_stage_2" 4 0 "Gnd" 6 0 "clk_stage_3" 6 0
+fet pfet 149 70 150 71 24 28 "Vdd" "clk_stage_2" 4 0 "Vdd" 12 0 "clk_stage_3" 12 0
+fet nfet 129 12 130 13 12 16 "Gnd" "clk_stage_2" 4 0 "Gnd" 6 0 "clk_stage_3" 6 0
+fet pfet 129 70 130 71 24 28 "Vdd" "clk_stage_2" 4 0 "Vdd" 12 0 "clk_stage_3" 12 0
+fet nfet 109 12 110 13 12 16 "Gnd" "clk_stage_2" 4 0 "Gnd" 6 0 "clk_stage_3" 6 0
+fet pfet 109 70 110 71 24 28 "Vdd" "clk_stage_2" 4 0 "Vdd" 12 0 "clk_stage_3" 12 0
+fet nfet 89 12 90 13 12 16 "Gnd" "clk_stage_2" 4 0 "Gnd" 6 0 "clk_stage_3" 6 0
+fet pfet 89 70 90 71 24 28 "Vdd" "clk_stage_2" 4 0 "Vdd" 12 0 "clk_stage_3" 12 0
+fet nfet 69 12 70 13 12 16 "Gnd" "clk_stage_1" 4 0 "Gnd" 6 0 "clk_stage_2" 6 0
+fet pfet 69 70 70 71 24 28 "Vdd" "clk_stage_1" 4 0 "Vdd" 12 0 "clk_stage_2" 12 0
+fet nfet 49 12 50 13 12 16 "Gnd" "clk_stage_1" 4 0 "Gnd" 6 0 "clk_stage_2" 6 0
+fet pfet 49 70 50 71 24 28 "Vdd" "clk_stage_1" 4 0 "Vdd" 12 0 "clk_stage_2" 12 0
+fet nfet 29 12 30 13 12 16 "Gnd" "clk_stage_1" 4 0 "Gnd" 6 0 "clk_stage_2" 6 0
+fet pfet 29 70 30 71 24 28 "Vdd" "clk_stage_1" 4 0 "Vdd" 12 0 "clk_stage_2" 12 0
+fet nfet 9 12 10 13 12 16 "Gnd" "clk_in" 4 0 "Gnd" 6 0 "clk_stage_1" 6 0
+fet pfet 9 70 10 71 24 28 "Vdd" "clk_in" 4 0 "Vdd" 12 0 "clk_stage_1" 12 0

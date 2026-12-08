@@ -1,0 +1,132 @@
+magic
+tech scmos
+timestamp 0
+use sff_redesigned_v2 u_acc_ff0
+timestamp 1796672088
+transform 1 0 0 0 1 6
+box 0 -6 520 244
+use sff_redesigned_v2 u_acc_ff1
+timestamp 1796672088
+transform 1 0 540 0 1 6
+box 0 -6 520 244
+use sff_redesigned_v2 u_acc_ff2
+timestamp 1796672088
+transform 1 0 1080 0 1 6
+box 0 -6 520 244
+use sff_redesigned_v2 u_acc_ff3
+timestamp 1796672088
+transform 1 0 1620 0 1 6
+box 0 -6 520 244
+use sff_redesigned_v2 u_acc_ff4
+timestamp 1796672088
+transform 1 0 2160 0 1 6
+box 0 -6 520 244
+use sff_redesigned_v2 u_acc_ff5
+timestamp 1796672088
+transform 1 0 0 0 1 276
+box 0 -6 520 244
+use sff_redesigned_v2 u_acc_ff6
+timestamp 1796672088
+transform 1 0 540 0 1 276
+box 0 -6 520 244
+use sff_redesigned_v2 u_acc_ff7
+timestamp 1796672088
+transform 1 0 1080 0 1 276
+box 0 -6 520 244
+use sff_redesigned_v2 u_reg_clear
+timestamp 1796672088
+transform 1 0 1620 0 1 276
+box 0 -6 520 244
+use sff_redesigned_v2 u_reg_zero
+timestamp 1796672088
+transform 1 0 2160 0 1 276
+box 0 -6 520 244
+use sff_redesigned_v2 u_reg_in0
+timestamp 1796672088
+transform 1 0 0 0 1 546
+box 0 -6 520 244
+use sff_redesigned_v2 u_reg_in1
+timestamp 1796672088
+transform 1 0 540 0 1 546
+box 0 -6 520 244
+use sff_redesigned_v2 u_reg_in2
+timestamp 1796672088
+transform 1 0 1080 0 1 546
+box 0 -6 520 244
+use sff_redesigned_v2 u_reg_in3
+timestamp 1796672088
+transform 1 0 1620 0 1 546
+box 0 -6 520 244
+use sff_redesigned_v2 u_reg_in4
+timestamp 1796672088
+transform 1 0 2160 0 1 546
+box 0 -6 520 244
+use add8_area_reduced u_add
+timestamp 1796673134
+transform 1 0 12 0 1 810
+box -12 0 2102 200
+use core_acc_clear8 u_acc_clear
+timestamp 1796425979
+transform 1 0 2146 0 1 810
+box -12 0 412 180
+use sff_redesigned_v2 u_reg_in5
+timestamp 1796672088
+transform 1 0 0 0 1 1036
+box 0 -6 520 244
+use sff_redesigned_v2 u_reg_in6
+timestamp 1796672088
+transform 1 0 540 0 1 1036
+box 0 -6 520 244
+use sff_redesigned_v2 u_reg_in7
+timestamp 1796672088
+transform 1 0 1080 0 1 1036
+box 0 -6 520 244
+use sff_redesigned_v2 u_max_ff0
+timestamp 1796672088
+transform 1 0 1620 0 1 1036
+box 0 -6 520 244
+use sff_redesigned_v2 u_max_ff1
+timestamp 1796672088
+transform 1 0 2160 0 1 1036
+box 0 -6 520 244
+use subtract9_area_reduced u_sub
+timestamp 1796674094
+transform 1 0 12 0 1 1300
+box -12 0 2252 200
+use core_zero8 u_zero
+timestamp 1796426163
+transform 1 0 2296 0 1 1300
+box -12 0 342 204
+use sff_redesigned_v2 u_max_ff2
+timestamp 1796672088
+transform 1 0 0 0 1 1530
+box 0 -6 520 244
+use sff_redesigned_v2 u_max_ff3
+timestamp 1796672088
+transform 1 0 540 0 1 1530
+box 0 -6 520 244
+use sff_redesigned_v2 u_max_ff4
+timestamp 1796672088
+transform 1 0 1080 0 1 1530
+box 0 -6 520 244
+use sff_redesigned_v2 u_max_ff5
+timestamp 1796672088
+transform 1 0 1620 0 1 1530
+box 0 -6 520 244
+use sff_redesigned_v2 u_max_ff6
+timestamp 1796672088
+transform 1 0 2160 0 1 1530
+box 0 -6 520 244
+use sff_redesigned_v2 u_max_ff7
+timestamp 1796672088
+transform 1 0 0 0 1 1800
+box 0 -6 520 244
+use core_max_next8 u_max_next
+timestamp 1796426120
+transform 1 0 552 0 1 1794
+box -12 0 1152 216
+use clkdrv_core u_clkdrv
+timestamp 1796505231
+transform 1 0 1736 0 1 1794
+box -12 0 812 180
+<< end >>
