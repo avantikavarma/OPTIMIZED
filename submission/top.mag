@@ -1,6 +1,6 @@
 magic
 tech scmos
-timestamp 1796876147
+timestamp 1796897837
 << checkpaint >>
 rect -3592 6679 -3410 6861
 rect -2814 6679 -2632 6861
@@ -666,7 +666,7 @@ timestamp 1085807705
 transform -1 0 -17932 0 1 2260
 box -52 60 3722 857
 use chip  u_chip
-timestamp 1796876146
+timestamp 1796897837
 transform 1 0 0 0 1 0
 box -17652 -8801 17652 8801
 << labels >>

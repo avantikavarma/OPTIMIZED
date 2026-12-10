@@ -1,0 +1,39 @@
+# EEC 116 final project: submission v3 (smallest core)
+
+Process SCMOS_DEEP, lambda = 0.09 um. Files to upload are in `submission/`:
+the 14 .mag files listed below plus `mysetup.cmd` (stepsize 3.04).
+
+| Metric | Value |
+|---|---|
+| core.mag box | 1655 x 559 lambda = 925,145 lambda^2 = 148.95 x 50.31 um = **7,494 um^2** |
+| top.mag minimum stepsize (no pending events) | **3.04 ns** (3.03 ns: 9 failed asserts, pending events) |
+| Max clock frequency | 1 / 3.04 ns = **329 MHz** |
+| core area x delay | 7,494 um^2 x 3.04 ns = **22,782 um^2*ns** |
+| chip.mag box | 35,304 x 17,602 lambda = 621,421,008 lambda^2 = 3177.36 x 1584.18 um = 5,033,510 um^2 |
+| Transistors | core 686 n + 686 p; top 5109 n + 5109 p |
+| Clock load C_L | 142.7 fF (26 FF CLK gates 111.2 + wire 31.5); driver stages 1, 3, 9, 27 x P12/N6 |
+
+Earlier versions: v1 (`final-submission` branch) 24,136 um^2 / 3.40 ns / 82,062;
+v2 15,718 um^2 / 2.70 ns / 42,439.
+
+## Checks run (on snake, Magic 8.3 + course ext2sim/irsim)
+- Every new cell: Magic DRC 0, unit test against a Python model (adder 66, subtractor 71,
+  max select 48, acc clear 40, zero 31 vectors; clock driver polarity): 0 failed.
+- core.mag: DRC 0, tbtest.cmd 0 failed asserts.
+- chip.mag and top.mag build: DRC 0 each.
+- TA flow from a fresh unzip of the 14 .mag + mysetup.cmd: extract top, ext2sim, tbtest.cmd at 3.04 ns: 0 failed asserts, 0 pending events.
+- Not yet done: re-extraction with `magic116` on a lab machine.
+
+## Cells
+| Cell | Size (lambda) | Role |
+|---|---|---|
+| dff_tiny | 123 pitch x 106 | 24T static positive-edge DFF (26 instances) |
+| sub9_tiny | 1468 x 106 | 9-bit in - max, D0..D8 (D8 = sign) |
+| add8_tiny | 1289 x 106 | 8-bit in + acc, S0..S8 (mirror adders) |
+| max_next_tiny | 747 x 106 | next = clear ? 0 : (D8 ? max : in) |
+| acc_clear_tiny | 425 x 106 | next = clear ? 0 : S |
+| zero_tiny | 262 x 106 | zero = (in == 0) |
+| clkdrv_tiny | 383 x 106 | 4-stage clock driver 1/3/9/27 units |
+| input_pad_buffered_v2, output_pad_buffered_v3, chip_power_pad, ninepF | unchanged | pads and 9 pF load |
+
+Generators: `fullchipoptimized/gen_strip.py` (logic cells), `gen_dff.py` (DFF), `core_build3.py` (core place and route).
