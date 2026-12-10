@@ -1,6 +1,7 @@
 # EEC 116 final project: submission v3 (smallest core)
 
-Process SCMOS_DEEP, lambda = 0.09 um. Files to upload are in `submission/`:
+Process SCMOS_DEEP, lambda = 0.09 um. Files to upload are in `submission/`
+(also holds the original course tbtest.cmd v1.2 and 1clk.cmd used for the checks):
 the 14 .mag files listed below plus `mysetup.cmd` (stepsize 3.04).
 
 | Metric | Value |
@@ -21,7 +22,7 @@ v2 15,718 um^2 / 2.70 ns / 42,439.
   max select 48, acc clear 40, zero 31 vectors; clock driver polarity): 0 failed.
 - core.mag: DRC 0, tbtest.cmd 0 failed asserts.
 - chip.mag and top.mag build: DRC 0 each.
-- TA flow from a fresh unzip of the 14 .mag + mysetup.cmd: extract top, ext2sim, tbtest.cmd at 3.04 ns: 0 failed asserts, 0 pending events.
+- TA flow from a fresh unzip of the 14 .mag + mysetup.cmd, with the original course tbtest.cmd (v1.2, 91 asserts): extract top, ext2sim, tbtest at 3.04 ns: 0 failed asserts, no pending events. At 3.03 ns: 9 failed asserts.
 - Not yet done: re-extraction with `magic116` on a lab machine.
 
 ## Cells
