@@ -1,6 +1,6 @@
 # mysetup.cmd (course version 1.0, stepsize set to the measured minimum)
 #--- Simulation stepsize. Modify to find the minimum cycle time of your design.
-stepsize 3.04
+stepsize 3.94
 
 # set input vectors
 vector ina  in7 in6 in5 in4 in3 in2 in1 in0
